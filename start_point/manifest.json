@@ -1,14 +1,14 @@
 {
-  "display_name": "PHP 8.5.12, PHPUnit 13.4.7",
+  "display_name": "PHP 8.5.12, PHPUnit 13.4.8",
   "language": [
     "PHP",
     "8.5.12"
   ],
   "test_framework": [
     "PHPUnit",
-    "13.4.7"
+    "13.4.8"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/php_unit:c207b01@sha256:78251549f437a69eb3c9983deb24abf92321e134b1ec4b736e758ba865fe89ad",
+  "image_name": "ghcr.io/cyber-dojo-languages/php_unit:c207b01@sha256:f9da23aaf3fcf9efa34d6b5fe01ad86cf7e0ad43da49149ac6a0af207bddba3a",
   "visible_filenames": [
     "HikerTest.php",
     "Hiker.php",
